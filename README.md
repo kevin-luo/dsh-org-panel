@@ -1,3 +1,11 @@
+> ## 项目演进说明
+>
+> 基于本项目的产品思路与工程实践，已经独立升级为新的项目仓库：[DSH Cyber](https://github.com/cyber-ai-agent/dsh-cyber)。
+>
+> DSH Cyber 面向本地优先的 AI 角色、数字员工与可视化世界运行时，持续建设持久化员工、世界与会话，角色和插件生态，Skill 安全治理、审批与审计，以及可共创的扩展市场。它承接了本项目在数字员工、工作组协作和 DSH 运行时方向上的探索，并将后续核心能力放在更完整的产品架构中持续演进。
+>
+> 欢迎前往 [cyber-ai-agent/dsh-cyber](https://github.com/cyber-ai-agent/dsh-cyber) 体验、反馈、提交 Issue 和 Pull Request，参与功能建设、问题修复与产品共创。
+
 # 赛博公司 · DSH 数字员工运行时 2.0
 
 > 把 DeepSeek Harness 变成一家公司：员工长期存在、各自成长，任务会自动组队，Web / 微信 / QQ / 飞书进入同一套协作运行时。
